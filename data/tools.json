@@ -1786,16 +1786,16 @@
     "start": "from agent_framework import Agent; agent = Agent(...); await agent.run('...')",
     "commands": [],
     "models": [],
-    "github": "https://github.com/microsoft/agent-framework",
+    "github": "https://github.com/microsoft/Agent-Framework-Samples",
     "docs": "https://learn.microsoft.com/agent-framework/overview",
     "addedAt": "2026-08-30",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
-      "https://github.com/microsoft/agent-framework/blob/main/docs/design/python-package-setup.md",
-      "https://github.com/microsoft/agent-framework/blob/main/python/samples/03-workflows/declarative/function_tools/README.md",
-      "https://github.com/microsoft/agent-framework/blob/main/python/packages/hosting/README.md",
-      "https://github.com/microsoft/agent-framework/blob/main/dotnet/src/Microsoft.Agents.AI.Workflows/InProcessExecution.cs",
+      "https://github.com/microsoft/Agent-Framework-Samples/blob/main/README.md",
+      "https://github.com/microsoft/agent-framework-go",
+      "https://github.com/microsoft/ai-agents-for-beginners",
+      "https://azure.microsoft.com/en-us/products/ai-foundry",
       "https://learn.microsoft.com/agent-framework/overview"
     ]
   },
@@ -1947,7 +1947,7 @@
       "gemini-2.5-pro"
     ],
     "github": "https://github.com/google/adk-python",
-    "docs": "https://google.github.io/adk-docs/",
+    "docs": "https://adk.dev/",
     "addedAt": "2026-08-30",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
@@ -2188,7 +2188,7 @@
       "https://github.com/mastra-ai/mastra/blob/main/docs/src/content/en/reference/core/mastra-class.mdx",
       "https://github.com/mastra-ai/mastra/blob/main/docs/src/content/en/docs/agents/networks.mdx",
       "https://github.com/mastra-ai/mastra/blob/main/docs/src/content/en/reference/manual-install.mdx",
-      "https://github.com/mastra-ai/mastra/blob/main/docs/src/content/en/docs/mastra-platform/studio.mdx"
+      "https://mastra.ai/docs/studio/overview"
     ]
   },
   {
@@ -3846,7 +3846,7 @@
       "https://chat.mistral.ai/",
       "https://docs.mistral.ai/",
       "https://docs.mistral.ai/llms-full.txt",
-      "https://docs.mistral.ai/capabilities/agents/",
+      "https://docs.mistral.ai/studio/agents/",
       "https://help.mistral.ai/"
     ]
   },
@@ -7113,10 +7113,10 @@
     "lastVerifiedAt": "2026-09-14",
     "sources": [
       "https://docs.superblocks.com/",
-      "https://docs.superblocks.com/generative-ai/ai-apps",
-      "https://docs.superblocks.com/generative-ai/generate-code",
+      "https://docs.superblocks.com/building-with-clark",
+      "https://docs.superblocks.com/building-with-clark/developing-apps-in-code",
       "https://docs.superblocks.com/development-lifecycle/version-control/superblocks-sdlc",
-      "https://docs.superblocks.com/development-lifecycle/build/local-dev",
+      "https://docs.superblocks.com/integrations/app-ai",
       "https://docs.superblocks.com/enterprise/hybrid-architecture/deployment"
     ]
   },
@@ -7536,8 +7536,8 @@
     "sources": [
       "https://docs.browser-use.com/",
       "https://github.com/browser-use/browser-use",
-      "https://github.com/browser-use/browser-use/blob/main/examples/cloud/README.md",
-      "https://github.com/browser-use/browser-use/blob/main/browser_use/browser/profile.py",
+      "https://docs.browser-use.com/cloud/agent/quickstart",
+      "https://docs.browser-use.com/cloud/api-v2/profiles/create-profile",
       "https://github.com/browser-use/browser-use/blob/main/AGENTS.md"
     ]
   },
@@ -12536,10 +12536,10 @@
     "sources": [
       "https://www.synthesia.io/",
       "https://docs.synthesia.io/",
-      "https://docs.synthesia.io/reference/create-a-video-from-a-template",
-      "https://docs.synthesia.io/reference/list-webhooks",
-      "https://docs.synthesia.io/reference/retrieve-a-video",
-      "https://docs.synthesia.io/reference/xliff-import"
+      "https://developers.synthesia.io/docs/video-api-reference/videos/create-a-video-from-a-template",
+      "https://developers.synthesia.io/docs/video-api-reference/webhooks/list-webhooks",
+      "https://developers.synthesia.io/docs/video-api-reference/videos/retrieve-a-video",
+      "https://developers.synthesia.io/docs/video-api-reference/translations/translate-and-generate-a-video-from-xliff-definition"
     ]
   },
   {
@@ -13429,7 +13429,7 @@
     "lastVerifiedAt": "2026-09-14",
     "sources": [
       "https://cartesia.ai/product",
-      "https://docs.cartesia.ai/2025-04-16/get-started/overview",
+      "https://docs.cartesia.ai/get-started/overview",
       "https://docs.cartesia.ai/get-started/realtime-text-to-speech-quickstart",
       "https://docs.cartesia.ai/api-reference/tts/websocket",
       "https://docs.cartesia.ai/changelog/2026",
@@ -14057,7 +14057,7 @@
     "sources": [
       "https://soniox.com/platform",
       "https://soniox.com/docs/sdk",
-      "https://api.soniox.com/v1/docs",
+      "https://docs.soniox.com",
       "https://soniox.com/docs/guides/temporary-api-keys",
       "https://soniox.com/docs/guides/usage-logs",
       "https://app.soniox.com/help-center/pricing/plans"
@@ -16555,13 +16555,13 @@
       "SDXL1.0-base"
     ],
     "github": "",
-    "docs": "https://hyperbolic.xyz/pricing",
+    "docs": "https://www.hyperbolic.ai/docs/overview/overview",
     "addedAt": "2026-09-12",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
       "https://hyperbolic.xyz/",
-      "https://hyperbolic.xyz/pricing",
+      "https://www.hyperbolic.ai/docs/overview/overview",
       "https://app.hyperbolic.xyz/models",
       "https://www.hyperbolic.ai/docs/inference/text-apis",
       "https://www.hyperbolic.ai/docs/inference/overview"
@@ -16749,8 +16749,8 @@
       "GPU availability, regional capacity, images, quotas, and API rate limits can change; verify the live console and docs before deployment.",
       "Review data handling, model licenses, filesystem permissions, and regional compliance requirements before uploading sensitive data."
     ],
-    "url": "https://lambda.ai/",
-    "domain": "lambda.ai",
+    "url": "https://lambda.com/",
+    "domain": "lambda.com",
     "favicon": "https://lambda.ai/hubfs/favicon-48x48-1.svg",
     "platforms": [
       "api",
@@ -16782,16 +16782,16 @@
       "Llama"
     ],
     "github": "",
-    "docs": "https://docs.lambda.ai/public-cloud/",
+    "docs": "https://docs.lambda.com/public-cloud/",
     "addedAt": "2026-09-12",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
-      "https://docs.lambda.ai/public-cloud/",
-      "https://docs.lambda.ai/public-cloud/on-demand/",
-      "https://docs.lambda.ai/public-cloud/cloud-api/",
-      "https://docs.lambda.ai/public-cloud/billing/",
-      "https://lambda.ai/instances"
+      "https://docs.lambda.com/public-cloud/",
+      "https://docs.lambda.com/public-cloud/on-demand/",
+      "https://docs.lambda.com/public-cloud/cloud-api/",
+      "https://docs.lambda.com/public-cloud/billing/",
+      "https://lambda.com/instances"
     ]
   },
   {
@@ -17150,10 +17150,10 @@
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
-      "https://weaviate.io/developers/weaviate/quickstart",
-      "https://weaviate.io/developers/weaviate/quickstart/local",
-      "https://weaviate.io/developers/weaviate/search/hybrid",
-      "https://weaviate.io/developers/weaviate/config-refs/schema",
+      "https://docs.weaviate.io/weaviate/quickstart",
+      "https://docs.weaviate.io/weaviate/quickstart/local",
+      "https://docs.weaviate.io/weaviate/search/hybrid",
+      "https://docs.weaviate.io/weaviate/config-refs/collections",
       "https://github.com/weaviate/docs/blob/main/docs/weaviate/client-libraries/typescript/notes-best-practices.mdx",
       "https://github.com/weaviate/docs/blob/main/_includes/code/tutorial.schema.index-settings.mdx"
     ]
@@ -17639,17 +17639,17 @@
       "custom scorers"
     ],
     "github": "",
-    "docs": "https://www.braintrust.dev/docs",
+    "docs": "https://docs.braintrust.dev/",
     "addedAt": "2026-09-12",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
-      "https://www.braintrust.dev/docs/evaluation-quickstart",
-      "https://www.braintrust.dev/docs/evaluate/write-prompts",
-      "https://www.braintrust.dev/docs/evaluate/run-evaluations",
-      "https://www.braintrust.dev/docs/annotate/datasets",
-      "https://www.braintrust.dev/docs/observe/examine-traces",
-      "https://www.braintrust.dev/docs/reference/cli/quickstart"
+      "https://docs.braintrust.dev/evaluation-quickstart",
+      "https://docs.braintrust.dev/evaluate/prompts",
+      "https://docs.braintrust.dev/evaluate/run-evaluations",
+      "https://docs.braintrust.dev/annotate/datasets",
+      "https://docs.braintrust.dev/observe/examine-traces",
+      "https://docs.braintrust.dev/reference/cli/quickstart"
     ]
   },
   {
@@ -17943,16 +17943,16 @@
       "custom Models and Scorers"
     ],
     "github": "",
-    "docs": "https://docs.wandb.ai/weave",
+    "docs": "https://docs.coreweave.com/products/wandb/weave",
     "addedAt": "2026-09-12",
     "updatedAt": "2026-09-14",
     "lastVerifiedAt": "2026-09-14",
     "sources": [
-      "https://docs.wandb.ai/weave/concepts/what-is-weave",
-      "https://docs.wandb.ai/weave/quickstart",
-      "https://docs.wandb.ai/weave/tutorial-eval",
-      "https://docs.wandb.ai/weave/guides/core-types/evaluations",
-      "https://docs.wandb.ai/weave/guides/tracking/create-call",
+      "https://docs.coreweave.com/products/wandb/weave/concepts/what-is-weave",
+      "https://docs.coreweave.com/products/wandb/weave/quickstart",
+      "https://docs.coreweave.com/products/wandb/weave/tutorial-eval",
+      "https://docs.coreweave.com/products/wandb/weave/guides/core-types/evaluations",
+      "https://docs.coreweave.com/products/wandb/weave/guides/tracking/create-call",
       "https://github.com/wandb/weave"
     ]
   },
